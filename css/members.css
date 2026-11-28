@@ -480,7 +480,7 @@ html {
   color: #333333;
   font-size: 15px;
   line-height: 1.7;
-  max-width: 310px; /* Forces natural wrap onto 2 lines */
+  max-width: 310px; 
   margin: 0 auto 38px;
   letter-spacing: 0.4px;
 }
@@ -504,7 +504,7 @@ html {
 @media (max-width: 650px) {
   .members-page {
     padding: 0 12px 50px;
-    background-attachment: scroll; /* Prevents background zoom/jitter on mobile */
+    background-attachment: scroll; 
   }
 
   .container {
@@ -519,7 +519,7 @@ html {
   }
 
   .controls-right {
-    display: contents; /* Allows icons and search bar to wrap independently */
+    display: contents; 
   }
 
   .icon-grid {
