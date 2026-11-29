@@ -883,7 +883,6 @@ select {
   resize: vertical;
 }
 .phone-input {
-  position: relative;
   display: flex;
   align-items: center;
   border: 1px solid #000;
@@ -891,112 +890,19 @@ select {
   background: #fff;
 }
 
-.code-radio {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.country-dropdown {
-  height: 100%;
-  flex-shrink: 0;
-}
-
 .selected-country {
   display: flex;
   align-items: center;
-  gap: 8px;
   height: 100%;
   padding: 0 10px 0 12px;
-  cursor: pointer;
-  list-style: none;
-  user-select: none;
-}
-
-.selected-country::-webkit-details-marker {
-  display: none;
-}
-
-.flag-svg {
-  width: 22px;
-  height: 15px;
   flex-shrink: 0;
+}
+.flag-svg {
+ width: 22px;
+  height: 15px;
   border: 1px solid rgba(0, 0, 0, 0.15);
   object-fit: cover;
   display: block;
-}
-
-.dropdown-arrow {
-  width: 11px;
-  height: 11px;
-  transition: transform 0.2s ease;
-}
-
-.country-dropdown[open] .dropdown-arrow {
-  transform: rotate(180deg);
-}
-
-.selected-item {
-  display: none;
-  align-items: center;
-}
-
-
-#code-us:checked ~ .country-dropdown .item-us,
-#code-ge:checked ~ .country-dropdown .item-ge,
-#code-gb:checked ~ .country-dropdown .item-gb,
-#code-ae:checked ~ .country-dropdown .item-ae,
-#code-uy:checked ~ .country-dropdown .item-uy,
-#code-de:checked ~ .country-dropdown .item-de,
-#code-fr:checked ~ .country-dropdown .item-fr,
-#code-it:checked ~ .country-dropdown .item-it,
-#code-es:checked ~ .country-dropdown .item-es,
-#code-tr:checked ~ .country-dropdown .item-tr,
-#code-ua:checked ~ .country-dropdown .item-ua {
-  display: flex;
-}
-
-
-#code-us:checked ~ .country-dropdown .opt-us,
-#code-ge:checked ~ .country-dropdown .opt-ge,
-#code-gb:checked ~ .country-dropdown .opt-gb,
-#code-ae:checked ~ .country-dropdown .opt-ae,
-#code-uy:checked ~ .country-dropdown .opt-uy,
-#code-de:checked ~ .country-dropdown .opt-de,
-#code-fr:checked ~ .country-dropdown .opt-fr,
-#code-it:checked ~ .country-dropdown .opt-it,
-#code-es:checked ~ .country-dropdown .opt-es,
-#code-tr:checked ~ .country-dropdown .opt-tr,
-#code-ua:checked ~ .country-dropdown .opt-ua {
-  background: #e2e2e2;
-}
-
-
-.country-list {
-  position: absolute;
-  top: calc(100% + 1px);
-  left: -1px;
-  width: 310px;
-  max-width: calc(100vw - 48px);
-  background: #fff;
-  border: 1px solid #d9d9d9;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
-  z-index: 50;
-}
-
-
-.country-search-wrapper {
-  padding: 16px 20px 12px;
-}
-
-.country-search-box {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  height: 40px;
-  padding: 0 12px;
-  border: 1px solid #000;
-  background: #fff;
 }
 
 .search-icon {
@@ -1004,35 +910,6 @@ select {
   height: 16px;
   color: #333;
   flex-shrink: 0;
-}
-
-.country-search-box input {
-  width: 100%;
-  border: 0;
-  outline: none;
-  font: inherit;
-  font-size: 15px;
-  background: transparent;
-}
-
-
-.country-options-scroll {
-  max-height: 210px;
-  overflow-y: auto;
-}
-
-.country-option {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 11px 20px;
-  font-size: 15px;
-  cursor: pointer;
-  transition: background 0.15s ease;
-}
-
-.country-option:hover {
-  background: #f2f2f2;
 }
 
 .phone-input input[type="tel"] {
