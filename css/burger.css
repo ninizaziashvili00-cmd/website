@@ -27,7 +27,7 @@ body {
 }
 
 .brand-name {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 700;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -81,4 +81,10 @@ body {
 
 .navigation a:hover{
     color: #3d7a80;
+}
+@media (max-height: 450px) {
+    .navigation {
+        gap: 12px;
+        padding-top: 8px;
+    }
 }
